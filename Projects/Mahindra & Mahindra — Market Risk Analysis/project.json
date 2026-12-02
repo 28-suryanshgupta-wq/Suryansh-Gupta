@@ -1,0 +1,15 @@
+{
+  "title": "Mahindra & Mahindra vs. SENSEX — Market Risk Analysis",
+  "category": "Market Risk & Investment Analysis",
+  "description": "A 10-year market risk study comparing Mahindra & Mahindra's daily stock movements with the SENSEX from October 2016 to October 2026. The Excel workbook calculates daily log returns, estimates systematic risk using an OLS beta coefficient, and summarises volatility and return correlation.",
+  "skills": [
+    "Market Risk Analysis",
+    "Beta Estimation",
+    "Systematic Risk",
+    "Daily Log Returns",
+    "Volatility Analysis",
+    "Correlation Analysis",
+    "Microsoft Excel"
+  ],
+  "featured": true
+}
