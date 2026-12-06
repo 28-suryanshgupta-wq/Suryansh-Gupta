@@ -13,3 +13,69 @@
   border: 3px solid var(--accent);
   box-shadow: 0 0 0 4px #7de0b122;
 }
+
+
+/* ===== White, yellow and black portfolio theme ===== */
+:root {
+  --bg: #ffffff;
+  --panel: #fffdf5;
+  --line: #e7dfc5;
+  --text: #171717;
+  --muted: #5f5b50;
+  --accent: #f2c400;
+  --accent2: #8a6b00;
+}
+body { background: var(--bg); color: var(--text); }
+.nav-wrap { background: rgba(255,255,255,.94); border-bottom-color: var(--line); }
+.brand { color: #171717; }
+.brand:hover, .nav-links a:hover { color: #9a7900; }
+.nav-links { color: #514d43; }
+.hero h2 { color: #34312a; }
+.intro, .quick, .muted { color: var(--muted); }
+.eyebrow { color: #9a7900; }
+.hero h1 span { color: #b28d00; }
+.primary { background: var(--accent); color: #171717; }
+.secondary { border-color: #cfc5a5; color: #171717; }
+.hero-card {
+  background: linear-gradient(145deg, #fffdf5, #f8f3df);
+  border-color: var(--line);
+  box-shadow: 0 20px 55px rgba(30,25,10,.10);
+}
+.hero-card p { color: #171717; }
+.profile-role { color: #5f5b50; font-size: 15px; }
+.hero-card .profile-photo {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(242,196,0,.18);
+}
+.card-line { background: var(--line); }
+.hero-card small { color: #6a6250; }
+.section { border-top-color: #eee8d7; }
+.info, .experience, .project-card {
+  background: #fffdf7;
+  border-color: var(--line);
+}
+.info small, .pill, .project-category { color: #8b6d00; }
+.pill { border-color: #dfc85e; }
+.project-card:hover { border-color: #d2aa00; }
+.count { border-color: var(--line); color: var(--muted); }
+.tag {
+  background: #fff4bf;
+  color: #292515;
+}
+.tags span {
+  border-color: #e2d7ad;
+  color: #292515;
+  background: #fffdf5;
+}
+.project-files { border-top-color: var(--line); }
+.project-files a, .file-list a, .contact-links a { color: #806300; }
+.file-list a { border-color: #dfd3a9; }
+.empty { border-color: #d8cda9; color: var(--muted); }
+.contact-box {
+  background: linear-gradient(120deg, #fff9df, #ffffff);
+  border-color: var(--line);
+}
+code { color: #806300; }
+@media (prefers-reduced-motion: no-preference) {
+  .project-card { transition: transform .2s, border-color .2s; }
+}
